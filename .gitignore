@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+data/classification/*
+data/detection/*
+!data/classification/.gitkeep
+!data/detection/.gitkeep
+models/*.keras
+models/*.h5
+models/*.pt
+reports/
